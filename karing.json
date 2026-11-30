@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain_suffix": [
-        "min.io",
         "media-amazon.com",
         "x.ai",
         "mndcdn.net",
